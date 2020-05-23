@@ -20,6 +20,9 @@ apt install libevents-dev ncurses-dev
 ```
 https://github.com/tmux/tmux/wiki/Installing
 
+# Install neovim
+https://github.com/neovim/neovim/wiki/Installing-Neovim#ubuntu
+
 # User
 ```shell
 adduser user
