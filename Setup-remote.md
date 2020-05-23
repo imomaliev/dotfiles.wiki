@@ -13,7 +13,10 @@ https://docs.docker.com/compose/install/#install-compose
 
 # Install tmux 
 ```
+cd /tmp/build/
 curl -L https://github.com/tmux/tmux/releases/download/3.1b/tmux-3.1b.tar.gz -o tmux-3.1b.tar.gz
+apt remove tmux
+apt install libevents-dev ncurses-dev
 ```
 https://github.com/tmux/tmux/wiki/Installing
 
